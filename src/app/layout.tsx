@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "DealFlow - Rental Deal Analyzer",
+  description:
+    "Analyze rental property investments with real-time ROI, cash flow, and cap rate calculations.",
 };
 
 export default function RootLayout({

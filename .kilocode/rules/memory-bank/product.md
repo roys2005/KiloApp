@@ -1,44 +1,42 @@
-# Product Context: Next.js Starter Template
+# Product Context: DealFlow Rental Analyzer
 
-## Why This Template Exists
+## Why This Exists
 
-Starting a new Next.js project involves boilerplate setup, configuration decisions, and establishing patterns. This template provides a clean, opinionated starting point that eliminates setup friction and establishes best practices from the start. It's optimized for AI-assisted development, where an AI can quickly extend the template based on user requirements.
+Real estate investors need quick, accurate analysis of rental properties to make informed investment decisions. Traditional spreadsheet analysis is slow and error-prone. DealFlow provides instant, interactive deal analysis with real-time financial calculations.
 
 ## Problems It Solves
 
-1. **Setup Time**: Eliminates boilerplate configuration (TypeScript, Tailwind, ESLint)
-2. **Decision Fatigue**: Pre-made choices for tooling and patterns
-3. **AI Context**: Memory bank provides persistent context for AI assistants
-4. **Extensibility**: Recipe system for adding common features
-5. **Consistency**: Standardized project structure and conventions
+1. **Speed**: Instant property analysis vs. manual spreadsheet calculations
+2. **Accuracy**: Standardized financial formulas (mortgage, cash flow, cap rate, CoC ROI)
+3. **Comparison**: Portfolio view allows comparing multiple deals side-by-side
+4. **Accessibility**: Clean UI makes complex financial analysis approachable
 
 ## How It Should Work (User Flow)
 
-1. User starts with this template
-2. User describes what they want to build to AI assistant
-3. AI adds pages, components, and features as needed
-4. AI uses recipes for common additions (database, auth)
-5. User previews changes via hot reload
-6. Iterate until satisfied
-7. Deploy
+1. User lands on Search view with hero section and property grid
+2. User searches/browses properties and clicks "Analyze Deal"
+3. Calculator view opens with pre-filled purchase price and default assumptions
+4. User adjusts investment parameters (down payment, interest rate, rent, etc.)
+5. Results dashboard updates in real-time showing monthly mortgage, cash flow, cap rate, and CoC ROI
+6. User saves the deal for later comparison
+7. Portfolio view shows all saved deals with key metrics in a table
 
 ## Key User Experience Goals
 
-- **Zero to Feature Fast**: Get building immediately, no setup required
-- **AI-Friendly**: Memory bank and recipes make AI assistance effective
-- **Flexible Foundation**: Can become any type of application
-- **Best Practices Built-In**: TypeScript strict mode, ESLint, clean structure
+- **Instant Feedback**: Dashboard updates as user types in form fields
+- **Professional Aesthetic**: Slate/emerald fintech theme, clean typography
+- **Clear Metrics**: Each financial metric has its own card with icon and trend indicator
+- **Simple Navigation**: Sidebar with Search, Calculator, and Portfolio links
 
-## What This Template Provides
+## What This Application Provides
 
-1. **Clean App Structure**: Single page ready for expansion
-2. **Type Safety**: Full TypeScript setup with strict mode
-3. **Modern Styling**: Tailwind CSS 4 ready to use
-4. **Code Quality**: ESLint configured
-5. **Extensibility**: Recipe system for common features
+1. **Property Search**: Mock property cards with images, prices, and specs
+2. **Deal Calculator**: Multi-step form with 8 financial inputs
+3. **Results Dashboard**: 4 key metrics + expense breakdown + investment summary
+4. **Portfolio Management**: Save, view, and delete analyzed deals
 
 ## Integration Points
 
-- **Database**: Use add-database recipe for Drizzle + SQLite
-- **Styling**: Tailwind CSS pre-configured
-- **AI Assistance**: Memory bank for context persistence
+- **Images**: Unsplash URLs for property photos
+- **Icons**: lucide-react for all UI icons
+- **Styling**: Tailwind CSS 4 utility classes

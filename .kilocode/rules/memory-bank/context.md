@@ -1,10 +1,10 @@
-# Active Context: Next.js Starter Template
+# Active Context: DealFlow Rental Analyzer
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Application Status**: ✅ Rental Deal Analyzer built and functional
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+The application is a rental property investment analyzer with three views: Search, Calculator, and Profile/Portfolio.
 
 ## Recently Completed
 
@@ -14,74 +14,46 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] Rental Deal Analyzer feature (Search, Calculator, Portfolio views)
+- [x] lucide-react icons integration
+- [x] Real-time financial calculations (mortgage, cash flow, cap rate, CoC ROI)
+- [x] Save/delete deal functionality with local state
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout | ✅ Ready |
-| `src/app/globals.css` | Global styles | ✅ Ready |
+| `src/app/page.tsx` | Home page - renders RentalDealAnalyzer | ✅ Ready |
+| `src/app/layout.tsx` | Root layout with DealFlow metadata | ✅ Ready |
+| `src/app/globals.css` | Global styles with Tailwind | ✅ Ready |
+| `src/components/RentalDealAnalyzer.tsx` | Main app component (all views) | ✅ Ready |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
 
 ## Current Focus
 
-The template is ready. Next steps depend on user requirements:
+The Rental Deal Analyzer is the primary feature with three views:
 
-1. What type of application to build
-2. What features are needed
-3. Design/branding preferences
+1. **Search View** - Hero section with address search, grid of 3 mock property cards
+2. **Calculator View** - Split-screen with investment parameter form (left) and live results dashboard (right)
+3. **Portfolio View** - Saved deals table with summary cards (avg cap rate, avg cash flow)
 
-## Quick Start Guide
+## Financial Formulas Implemented
 
-### To add a new page:
+- Monthly Mortgage: M = P * [r(1+r)^n] / [(1+r)^n - 1]
+- Cash Flow: Monthly Rent - (Mortgage + Taxes + Insurance + HOA)
+- Cap Rate: (Annual NOI / Purchase Price) * 100
+- Cash-on-Cash ROI: (Annual Cash Flow / Total Cash Invested) * 100
 
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
-```
+## Design
 
-### To add components:
-
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
-
-### To add a database:
-
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
-```
-
-## Available Recipes
-
-| Recipe | File | Use Case |
-|--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
-
-## Pending Improvements
-
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+- Slate/white/emerald fintech theme
+- lucide-react icons for all metrics
+- Responsive sidebar navigation
+- Real-time form updates via useState
 
 ## Session History
 
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| Today | Built full Rental Deal Analyzer with Search, Calculator, and Portfolio views |
